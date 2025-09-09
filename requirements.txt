@@ -1,0 +1,7 @@
+streamlit>=1.24.0
+openai-whisper
+gTTS>=2.3.2
+transformers
+torch
+torchaudio
+soundfile>=0.12.1
